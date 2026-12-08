@@ -6,7 +6,7 @@ Fork: https://github.com/qhuyyy/K5-L2-Day22-Nhom044-OMS · Phân công: [TEAM.md
 ## Seat map và bộ dữ liệu
 
 - **Ca và gói:** ca sáng, gói `class-a-student`, 20 ảnh bài làm 960×640. Gói được cài bằng `install-pack`, SHA-256 khớp, giữ nguyên `qc/pack_manifest.jsonl`.
-- **Seat map:** `config/seat_maps/zoe_rear.json` (`zoe_rear_v1`), camera hàng ghế sau. Trên camera này chỉ quan sát được **S3** và **S5**. Nhóm không suy ghế từ vị trí x khi seat map không cho phép. Bản cuối có 41 box: 25 box S3, 16 box S5, không có box S1/S2.
+- **Seat map:** `config/seat_maps/zoe_rear.json` (`zoe_rear_v1`), camera nhìn băng ghế sau 3 chỗ: trái ảnh là **S3**, giữa là **S4**, phải ảnh là **S5**; cả ba ghế đều quan sát được, camera không nhìn S1/S2. Ảnh của gói không có người ngồi ghế giữa nên S4 để trống. Nhóm không suy ghế từ vị trí x khi seat map không cho phép. Bản cuối có 41 box: 25 box S3, 16 box S5, không có box S1/S2.
 - **Phạm vi nhãn:** `oms.xml` gồm 20 ảnh. `pose.xml` gồm 8 ảnh có `pose_required=true`: `wa01, wa03, wa04, wa05, wa08, wa09, wa13, wa20`. Các ảnh `wa11`–`wa20` sửa từ nhãn khởi tạo `work_noisy.xml`, không nộp lại nguyên file đó.
 - **Dữ liệu và giấy phép:** ảnh SVIRO, giấy phép CC BY-NC-SA 4.0 (`data/licenses/SVIRO.md`, `docs/DATA_USAGE.md`). Chỉ dùng cho học tập phi thương mại. Không đưa JPEG của gói lớp, file ZIP hay prelabel lên fork.
 
