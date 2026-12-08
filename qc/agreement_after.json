@@ -1,0 +1,64 @@
+{
+  "oms": {
+    "images": [
+      "d22_wa08.jpg",
+      "d22_wa11.jpg",
+      "d22_wa13.jpg",
+      "d22_wa15.jpg",
+      "d22_wa17.jpg"
+    ],
+    "units": 14,
+    "disagree_units": 0,
+    "disagree_rate": 0.0,
+    "attr_agreement": {
+      "label": 1.0,
+      "seat": 1.0,
+      "age": 1.0,
+      "belt": null
+    },
+    "iou_pass_rate": 1.0,
+    "disagreements": []
+  },
+  "pose": [
+    {
+      "image": "d22_wa08.jpg",
+      "seat": "S3",
+      "state_accuracy": 1.0,
+      "state_support": 17,
+      "visible_pck": 1.0,
+      "visible_support": 10,
+      "occluded_pck": 1.0,
+      "occluded_support": 5
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "seat": "S5",
+      "state_accuracy": 1.0,
+      "state_support": 17,
+      "visible_pck": 1.0,
+      "visible_support": 12,
+      "occluded_pck": 1.0,
+      "occluded_support": 2
+    },
+    {
+      "image": "d22_wa20.jpg",
+      "seat": "S5",
+      "state_accuracy": 1.0,
+      "state_support": 17,
+      "visible_pck": 0.8,
+      "visible_support": 15,
+      "occluded_pck": 1.0,
+      "occluded_support": 1
+    },
+    {
+      "image": "d22_wa13.jpg",
+      "seat": "S3",
+      "state_accuracy": 1.0,
+      "state_support": 17,
+      "visible_pck": 1.0,
+      "visible_support": 13,
+      "occluded_pck": 1.0,
+      "occluded_support": 3
+    }
+  ]
+}
