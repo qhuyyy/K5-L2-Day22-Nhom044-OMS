@@ -1,0 +1,6 @@
+image,issue,status,reason,reviewer
+d22_wa11.jpg,E_SEAT_LAYOUT: prelabel gán person ghế S1 (không có trên camera hàng sau),open,Checker báo trên work_noisy.xml; chờ bản sửa của người gán để đối chiếu ảnh,Nguyễn Sỹ Kiên
+d22_wa12.jpg,E_SCHEMA: prelabel person S3 thiếu thuộc tính belt,open,Checker báo trên work_noisy.xml; cần xem dây chéo vai–hông trên ảnh,Nguyễn Sỹ Kiên
+d22_wa14.jpg,R_DUP_SEAT: prelabel có hai person cùng ghế S3,open,Checker báo REVIEW; mở ảnh xem là người lớn bế trẻ hay gán sai ghế,Nguyễn Sỹ Kiên
+d22_wa19.jpg,E_SCHEMA: prelabel person thiếu thuộc tính belt,open,Checker báo trên work_noisy.xml; cần xem dây chéo vai–hông trên ảnh,Nguyễn Sỹ Kiên
+d22_wa09.jpg,"R_SCOPE: skeleton person S5 có 5/17 điểm visible (tai 5, vai 7, khuỷu 9, hông 12, 13), dưới ngưỡng 6 nhưng có mốc đầu (UNCERTAIN_SCOPE)",ignored,"Người gán quyết giữ skeleton: ảnh rất tối, người nằm nghiêng quay lưng nhưng vai, khuỷu và hông thấy rõ trên phần thân được chiếu sáng; các điểm còn lại để outside. Box OMS person S5 giữ nguyên",Bùi Quang Huy
