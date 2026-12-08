@@ -19,7 +19,7 @@
 - Xác nhận 4 lỗi khởi tạo trong `work_noisy.xml` (`E_SEAT_LAYOUT` `wa11`, `E_SCHEMA` `wa12` & `wa19`, `R_DUP_SEAT` `wa14`) đều đã được Anh và Huy sửa đúng trong bản `before` → cập nhật trạng thái `fixed` trong `qc/review_log.csv`.
 
 **2. Đối chiếu độc lập (`agree`) và soi trực quan từng ảnh.**
-- **OMS (5 ảnh đối chiếu, 14 box):** Bản `before` khớp **100%** với bản độc lập của Khánh (`0/14` đơn vị bất đồng; `label=1.0`, `seat=1.0`, `age=1.0`, `belt` và `occluded` khớp 100%, `IoU` từ `0.917` đến `0.997`).
+- **OMS (5 ảnh đối chiếu, 14 box):** Bản `before` khớp **100%** với bản độc lập của Khánh (`0/14` đơn vị bất đồng; `label=1.0`, `seat=1.0`, `age=1.0`, `belt: null` do không có số đối chiếu tự động trong `agreement_*.json` nên kiểm bằng mắt trên 20 person, `IoU` từ `0.917` đến `0.997`).
 - **Soi tăng sáng 4 ảnh tối (`wa05, wa09, wa12, wa16`):** Phát hiện box `child_seat` S3 trên `d22_wa05.jpg` của lượt 1 bị hụt ~1/3 phần bên trái (`xtl=133.4` trong khi thân ghế sơ sinh xoay ngược kéo tới sát mép trái `x=0`). Đồng thời phát hiện `person` S5 trên `d22_wa09.jpg` và `d22_wa19.jpg` bị cắt khung ở mép ảnh nhưng chưa bật `occluded=1`.
 - **Pose (8 ảnh, đối chiếu 3 ảnh `wa08, wa13, wa20`):** Phát hiện 5 vấn đề lớn mà checker tự động không báo `ERROR`:
   1. `d22_wa13.jpg` S3 bị thiếu hoàn toàn trong `XuanAnh_pose_before.xml` (trong khi trẻ sơ sinh nhìn rõ đầu và 13 điểm visible, `IN_SCOPE`).
